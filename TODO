@@ -163,3 +163,14 @@ here's maybe another way to think about what to put in the essay: ask what the m
   this, the essay could balance this by highlighting the practical
   utility and consistency of the material conditional in logical
   reasoning."
+
+- explain how, in proof by contradiction, you may have a bunch of other
+  assumptions in addition to the faulty assumption that you assumed (in order
+  to prove its negation), and how, it's not clear how logic is "supposed to"
+  know which of the things you assumed was false. (the answer is that it
+  doesn't actually matter, you're proving something about the relationship
+  among the statements, i.e. you are proving an implication, so it could have
+  been any of the statements that you concluded was false.)
+
+- i think i need to talk about first order logic as well, because propositional
+  logic is too simple.
