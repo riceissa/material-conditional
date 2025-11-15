@@ -174,3 +174,10 @@ here's maybe another way to think about what to put in the essay: ask what the m
 
 - i think i need to talk about first order logic as well, because propositional
   logic is too simple.
+
+- i sort of like this new framing i just came up with: "Suppose you know that
+  P or Q, and then you find out that P is false. So you conclude Q is true.
+  Notice how that reasoning feels, in your mind and body. The justification of
+  the material conditional is basically exactly like that, except that instead
+  of P or Q, you start out with not-P or Q, so that if you find out that P
+  is _true_, then you conclude that Q is true".
